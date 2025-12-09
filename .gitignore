@@ -1,0 +1,19 @@
+# Build directories
+build/
+cmake-build-*/
+
+# Executables
+*.exe
+*.pdb
+*.ilk
+
+# IDE
+.vs/
+.vscode/
+*.user
+*.suo
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
